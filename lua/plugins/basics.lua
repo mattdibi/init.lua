@@ -2,7 +2,6 @@ return {
     "ntpeters/vim-better-whitespace",
     "tpope/vim-surround",
     "tpope/vim-repeat",
-    "tpope/vim-commentary",
     "neovim/nvim-lspconfig",
     {
         "mfussenegger/nvim-jdtls",
