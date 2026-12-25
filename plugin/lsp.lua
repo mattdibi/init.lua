@@ -83,6 +83,25 @@ if vim.tbl_contains(installed_lsps, "jdtls") then
     })
 end
 
+if vim.tbl_contains(installed_lsps, "ty") then
+    -- References:
+    -- https://docs.astral.sh/ty/coming-from-mypy-or-pyright/#recommended-configuration
+    vim.lsp.config('ty', {
+        settings = {
+            ty = {
+                configuration = {
+                    rules = {
+                        ["dynamic-function-decorator-return"] = "error",
+                        ["missing-type-argument"] = "error",
+                        ["possibly-unresolved-reference"] = "warn",
+                        ["unsound-return"] = "error"
+                    }
+                }
+            },
+        },
+    })
+end
+
 for _,v in ipairs(installed_lsps) do
     vim.lsp.enable(v)
 end
