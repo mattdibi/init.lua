@@ -2,7 +2,7 @@
 
 **Requirements**: ripgrep
 
-Tested on Neovim v0.12.2
+Tested on Neovim v0.13.0
 
 ## Installing LSPs
 
