@@ -36,7 +36,7 @@ return {
                     },
                 },
             },
-            extensions = {}
+            extensions = { 'oil' }
         }
 
         -- Smarter focus detection
